@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Firebase local cache & logs
+.firebase/
+*-debug.log
+firebase-debug.*.log
+
+# Never commit service-account keys — CI uses a GitHub secret instead
+*serviceAccount*.json
+*-key.json
+
+# macOS
+.DS_Store
